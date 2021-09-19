@@ -1,1 +1,1 @@
-Welcome to the 2021-n10-kubernetes-rpi wiki!
+La idea es crear un cluster de servidores raspberry pi usando Kubernetes y Docker.
