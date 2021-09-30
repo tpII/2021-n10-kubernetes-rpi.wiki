@@ -43,12 +43,14 @@ Documentación oficial de Kubernetes: https://kubernetes.io/docs/home/
 
 Recibidas las SBC, se procedió a evaluar el estado y los materiales.
 
-El sistema operativo que se utilizará para el proyecto en cada una de las Raspberry Pi será Raspbian 10 (Buster) con el kernel de linux version 5.10. Se comprobó utilizando los comandos
+El sistema operativo que se utilizará para el proyecto en cada una de las Raspberry Pi será Raspbian 10 (Buster) con kernel Linux version 5.10. Se comprobó utilizando los comandos
 
 ```
 uname -r
 cat /etc/os-release
 ```
+![](https://github.com/tpII/2021-n10-kubernetes-rpi/blob/images/Bitacora_30.9_version_SO.png)
+
 Para no tener que modificar la configuración de Access Point de las Raspberry Pi,
 se las conectó mediante cables ethernet a un access point.
 
