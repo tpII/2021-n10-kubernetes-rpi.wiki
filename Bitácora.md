@@ -104,3 +104,58 @@ vcgencmd get_throttled
 [Referencia documentación Raspberry Pi](https://www.raspberrypi.org/documentation/computers/os.html#vcgencmd)
 
 Si deseamos interpretar la respuesta, convertimos el valor hexadecimal que devuelve el comando y comparamos bit a bit.
+En nuestro caso, la respuesta fue "0x0", por lo que no se encuentran condiciones anormales.
+
+## Instalación de Docker
+
+A fin de realizar pruebas con contenedores en el sistema antes de comenzar con el uso de un orquestador, instalamos docker y comprobamos su funcionamiento.
+
+Para instalarlo, utilizamos un script recomendado por docker para instalar dicho sistema en casi cualquier distribucion de linux
+```
+curl -sSL https://get.docker.com/ | sh
+```
+
+Agregamos al usuario actual al grupo "docker" para poder utilizar los comandos de docker sin necesidad de ser superusuario
+
+```
+sudo usermod -aG docker $USER
+```
+
+comprobamos que docker esté corriendo utilizando
+
+Iniciamos el daemon de docker
+
+```
+sudo systemctl start docker
+```
+
+```
+docker version
+```
+
+**OPCIONAL**: Aparentemente, al instalar docker se agregó la entrada de que permite iniciar el daemon de docker junto con el resto del sistema. Si esta funcionalidad es necesaria, puede activarse utilizando
+
+```
+sudo systemctl enable docker
+```
+
+Si se desea desactivar la misma
+```
+sudo systemclt disable docker
+```
+Como prueba, iniciamos un contenedor con una imagen de Nginx (un popular webserver).
+```
+docker container run --rm -p 80:80 nginx
+```
+* `--rm` indica a docker que debe eliminar el contenedor una vez terminada su ejecucion
+* `-p` indica los puertos a exponer y ligar entre la SBC y en la red de contenedores, respectivamente.
+
+Luego, utilizamos un navegador desde cualquier computadora conectada a la misma red que las SBC e insertamos la direccion IP de aquella que hemos configurado con el servidor Nginx.
+Debería aparecer un mensaje como el siguiente.
+
+![](https://github.com/tpII/2021-n10-kubernetes-rpi/blob/images/Bitacora_12.10_nginx.png)
+
+Para finalizar el proceso, simplemente pulsamos `ctrl + c`
+***
+
+***
