@@ -78,12 +78,12 @@ interface eth0
     static domain_name_servers=192.168.0.1
 ```
 
-'x' es el número de la RPi, 1 o 2.
+`x` es el número de la RPi, `1` o `2`.
 
 Esta configuración permite que las Raspberry Pi operen via cable ethernet
 y sean consistentes al conectarse a cualquier red cuyo router tenga la 
-direccion 192.168.0.1, y las direcciones 192.168.0.201/24 y
-192.168.0.202/24 se encuentren disponibles.
+direccion `192.168.0.1`, y las direcciones `192.168.0.201/24` y
+`192.168.0.202/24` se encuentren disponibles.
 
 Con la finalidad de ahorrar energia y reducir interferencias, se desactiva las
 antenas de WiFi de las Raspberry Pi.
@@ -104,7 +104,7 @@ vcgencmd get_throttled
 [Referencia documentación Raspberry Pi](https://www.raspberrypi.org/documentation/computers/os.html#vcgencmd)
 
 Si deseamos interpretar la respuesta, convertimos el valor hexadecimal que devuelve el comando y comparamos bit a bit.
-En nuestro caso, la respuesta fue "0x0", por lo que no se encuentran condiciones anormales.
+En nuestro caso, la respuesta fue `0x0`, por lo que no se encuentran condiciones anormales.
 
 ## Instalación de Docker
 
