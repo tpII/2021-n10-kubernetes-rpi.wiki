@@ -1,5 +1,5 @@
 16 de Agosto: me pase una hora leyendo la documentación de docker en https://docs.docker.com/get-started/. **F.P.**
-
+dbuserpwd
 29 de Agosto: Recopilar información sobre docker y kubernetes. **ALC**
 
 > Que es Kubernetes? https://tanzu.vmware.com/developer/guides/kubernetes/what-is-kubernetes/
@@ -173,9 +173,12 @@ Una vez que se termino de levantar, se corrobora que el contenedor esté corrien
 Luego, a modo de prueba se procede a crear una nueva tabla en la BD. Para esto se utilizó el programa DBeaver. La conexión a la base de datos local, si no se cambia la configuración del proyecto semilla, se configura de la siguiente manera:
 
 `Server Host: localhost
+
 Port: 3306
 Database: boilerplate_db
+
 Username: dbuser
+
 Password: dbuserpwd
 
 Driver: MySQL`
