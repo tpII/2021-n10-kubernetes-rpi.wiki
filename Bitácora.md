@@ -159,3 +159,36 @@ Para finalizar el proceso, simplemente pulsamos `ctrl + c`
 ***
 
 ***
+
+24 de Octubre: se buscó un proyecto semilla para facilitar la configuración inicial de la aplicación de prueba. Despues de probar con varios proyectos públicos encontrados en github, la gran mayoría de los cuales o no incluían una base de datos o no estaban demasiado desactualizados como para funcionar, se terminó optando por el siguiente: https://github.com/rgaino/docker-node-react-mysql-boilerplate
+
+Hecho el git pull, el proyecto se puede levantar usan el compando:
+
+`docker-compose up`
+
+Una vez que se termino de levantar, se corrobora que el contenedor esté corriendo correctamente con el comando:
+
+`docker ps`
+
+Luego, a modo de prueba se procede a crear una nueva tabla en la BD. Para esto se utilizó el programa DBeaver. La conexión a la base de datos local, si no se cambia la configuración del proyecto semilla, se configura de la siguiente manera:
+
+`Server Host: localhost
+Port: 3306
+Database: boilerplate_db
+Username: dbuser
+Password: dbuserpwd
+
+Driver: MySQL`
+
+Se procede a crear una tabla sencilla usando la interfaz gráfica de DBeaver. El código DDL generado es el siguiente:
+
+CREATE TABLE boilerplate_db.Sensores (
+	temp DOUBLE NULL,
+	id BIGINT UNSIGNED auto_increment NOT NULL,
+	CONSTRAINT Sensores_PK PRIMARY KEY (id)
+)
+ENGINE=InnoDB
+DEFAULT CHARSET=latin1
+COLLATE=latin1_swedish_ci;
+
+Se persisten los cambios y se corrobora que la base de datos está funcionando correctamente.
