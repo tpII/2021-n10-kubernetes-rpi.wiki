@@ -156,7 +156,6 @@ Debería aparecer un mensaje como el siguiente.
 ![](https://github.com/tpII/2021-n10-kubernetes-rpi/blob/images/Bitacora_12.10_nginx.png)
 
 Para finalizar el proceso, simplemente pulsamos `ctrl + c`
-***
 
 ***
 
@@ -191,3 +190,9 @@ DEFAULT CHARSET=latin1
 COLLATE=latin1_swedish_ci;
 
 Se persisten los cambios y se corrobora que la base de datos está funcionando correctamente.
+
+***
+
+7 de noviembre:
+
+Se investigaron los framework express y sequelize de javascript para escribir una API REST y manejar los ORM respectivamente.
