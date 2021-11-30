@@ -318,7 +318,7 @@ Luego de unos minutos, comprobamos el estado del sistema utilizando haciendo que
 
     kubectl get nodes
 
-https://github.com/tpII/2021-n10-kubernetes-rpi/blob/kubernetes_instalation/Images/2_Prueva_k3s_master.png
+![](https://github.com/tpII/2021-n10-kubernetes-rpi/blob/kubernetes_instalation/Images/2_Prueva_k3s_master.png)
 
 *Instalacion en nodos worker*
 
