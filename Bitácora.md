@@ -1,4 +1,4 @@
-##Investigación
+## Investigación
 
 16 de Agosto: me pase una hora leyendo la documentación de docker en https://docs.docker.com/get-started/. **F.P.**
 dbuserpwd
@@ -467,6 +467,8 @@ Luego simplemente corremos el script.
 Nos dirigimos a un navegador web y colocamos la dirección de nuestra pagina web.
 
     {ip_nodo_host}:5000
+
+![](https://github.com/tpII/2021-n10-kubernetes-rpi/blob/flask_test/Images/Screenshot%20from%202021-12-05%2019-38-59.png?raw=true)
 
 
 
