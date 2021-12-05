@@ -257,7 +257,7 @@ El mismo se encuentra dentro del archivo dht11_sensor_test.py, dentro del direct
 
 ***
 
-##Preparativos
+## Preparativos para el cluster con K3s
 
 Enabling cgroups for Raspbian Busterhttps://rancher.com/docs/k3s/latest/en/installation/installation-requirements/
 
@@ -287,7 +287,7 @@ reiniciamos el sistema
 
     sudo reboot
 
-##Instalación en el nodo maestro
+## Instalación de K3s en el nodo maestro
 
 Una vez realizados los preparativos, instalamos K3s en modo superusuario
 
@@ -320,7 +320,7 @@ Luego de unos minutos, comprobamos el estado del sistema utilizando haciendo que
 
 ![](https://github.com/tpII/2021-n10-kubernetes-rpi/blob/kubernetes_instalation/Images/2_Prueva_k3s_master.png)
 
-*Instalacion en nodos worker*
+## Instalacion de K3s en nodos worker
 
 Es necesario realizar los mismos preparativos que para el nodo maestro, pero la instalación cambia un poco.
 
@@ -351,7 +351,7 @@ En nuestro caso, utilizamos la configuración:
 
 ![](https://github.com/tpII/2021-n10-kubernetes-rpi/blob/kubernetes_instalation/Images/4_Instalacion_k3s_worker.png)
 
-##Corriendo el script en un contenedor
+## Corriendo el script en un contenedor
 
 Para utilizar dicho script con docker, primero debemos crear una imagen. Y antes de ello, debemos crear un dockerfile para especificar como crearla.
 
