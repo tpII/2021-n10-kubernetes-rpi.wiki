@@ -450,10 +450,6 @@ def home():
     else:
         return("Falla de lectura. Reintentando...")
 
-@app.route('/welcome')
-def welcome():
-    return render_template('welcome.html')  # render a template
-
 # start the server with the 'run()' method
 if __name__ == '__main__':
     port = int(os.environ.get("PORT", 5000))
