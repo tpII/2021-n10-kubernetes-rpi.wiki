@@ -421,6 +421,8 @@ Notece el parametro `--privileged` para que el contenedor pueda acceder a los di
 
 ## Pagia web del sensor con Flask
 
+4 de Diciembre 
+
 Teniendo nuestro sensor funcionando, procedemos a crear una pagina web que muestre los datos del sensor. Para ello, utilizaremos la librería Flask.
 
     pip3 install Flask
