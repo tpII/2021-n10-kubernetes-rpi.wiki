@@ -429,6 +429,7 @@ Docker Privileged: <https://phoenixnap.com/kb/docker-privileged>
 Teniendo nuestro sensor funcionando, procedemos a crear una pagina web que muestre los datos del sensor. Para ello, utilizaremos la librería Flask.
 
 Fask quick start: https://flask.palletsprojects.com/en/2.0.x/quickstart/
+
 Flask Tutorial: https://pythonbasics.org/flask-tutorial-hello-world/
 
     pip3 install Flask
@@ -505,7 +506,9 @@ Una vez terminada, corremos un contenedor en docker para probarla. En este caso,
 ## Subiendo la imagen a docker hub
 
 Docker hub: https://hub.docker.com/
+
 Docker hub quickstart: https://docs.docker.com/docker-hub/
+
 Docker Repositories: https://docs.docker.com/docker-hub/repos/
 
 El tener la imagen creada por nosotros subida a un repositorio en docker hub, permite facilitar el proceso de deployment en otras plataformas, incluyendo el cluster en si.
@@ -545,6 +548,7 @@ En nuestro caso, debemos crear un archivo de configuración de contenedores y ot
 Al igual que con docker, es necesario que la capsula que contenga la aplicación funcione en modo privilegiado.
 
 Pod Security Polices: https://kubernetes.io/docs/concepts/policy/pod-security-policy/#privileged
+
 Kubernetes Privileged Pod Practical Example: https://www.golinuxcloud.com/kubernetes-privileged-pod-examples/
 
     nano sensor.yaml
@@ -582,6 +586,7 @@ spec:
 Paremonos en la ultima sentencia de la seccion "nodeSelector". En nuestro caso, el sensor se encuentra conectado a una unica placa Raspberry Pi 3B+ mediante GPIO. Por lo tanto, si querémos que el sistema sea capaz de obtener información del sensor, debemos especificar que el nodo debe tener el dispositivo DHT11. Para ello, nos valemos de la posibilidad de usar etiquetas o labels para cada nodo.
 
 Assigning pods to nodes: https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/
+
 How to use Node Selectors in Kubernetes: https://www.howtoforge.com/use-node-selectors-in-kubernetes/
 
 Desde el nodo maestro, agregaremos una etiqueta para que el nodo seleccionado por el sistema sea el correcto.
