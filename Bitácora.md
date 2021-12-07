@@ -530,6 +530,8 @@ Luego, iniciamos sesion y subimos el archivo a docker hub.
 
     docker push nombre_de_usuario/nombre_repositorio:tag_destino
 
+![](https://github.com/tpII/2021-n10-kubernetes-rpi/blob/images/Pushing_to_dockerhub.png)
+
 Al finalizar la carga, cerramos sesion.
 
     docker logout
@@ -601,6 +603,8 @@ Para comprovar la etiqueta, podemos usar el comando:
 
     kubectl get nodes --show-labels
 
+![](https://github.com/tpII/2021-n10-kubernetes-rpi/blob/images/Adding_lavels.png)
+
 Creada nuestra etiqueta, procedemos a lanzar la aplicacion en el cluster.
 
     kubectl apply -f sensor.yaml
@@ -608,6 +612,8 @@ Creada nuestra etiqueta, procedemos a lanzar la aplicacion en el cluster.
 Podemos ver los resultados en la consola de kubernetes.
 
     kubectl get pods -o wide
+
+![](https://github.com/tpII/2021-n10-kubernetes-rpi/blob/images/Creating_first_pod.png)
 
 Para poder acceder a la aplicación, todavia debemos crear el servicio que se encargue de redireccionar las solicitudes del exterior al contenedor de la apliacion. Este tipo de servicio se llama "nodeport".
 
@@ -637,9 +643,15 @@ Podemos comprovar que el servicio esté corriendo utilizando:
 
         kubectl get services
 
+![](https://github.com/tpII/2021-n10-kubernetes-rpi/blob/images/Cluster_status.png)
+
+![](https://github.com/tpII/2021-n10-kubernetes-rpi/blob/images/Cluster_status_2.png)
+
 Por ultimo, accedemos desde el exterior al contenedor de la aplicacion. Desde una computadora dentro de la misma red, accedemos utilizando la direccion ip de cualquier nodo del cluster desde un navegador web.
 
     http://[ip del nodo]:30001
+
+![](https://github.com/tpII/2021-n10-kubernetes-rpi/blob/images/Access_to_cluster_app.png)
 
 En caso de querer eliminar el servicio o el contenedor, podemos hacerlo con los comandos:
 
