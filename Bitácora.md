@@ -643,8 +643,6 @@ Podemos comprovar que el servicio esté corriendo utilizando:
 
         kubectl get services
 
-![](https://github.com/tpII/2021-n10-kubernetes-rpi/blob/images/Cluster_status.png)
-
 ![](https://github.com/tpII/2021-n10-kubernetes-rpi/blob/images/Cluster_status_2.png)
 
 Por ultimo, accedemos desde el exterior al contenedor de la aplicacion. Desde una computadora dentro de la misma red, accedemos utilizando la direccion ip de cualquier nodo del cluster desde un navegador web.
