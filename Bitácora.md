@@ -29,7 +29,7 @@ Alta disponibilidad con Kubernetes: https://medium.com/velotio-perspectives/demy
 Tutorial oficial de docker: https://docs.docker.com/get-started
 
 
-11 de Septmiebre: experimentos con Dockerizando un projecto personal y desplegándolo a Heroku
+11 de Septiembre: experimentos con Dockerizando un projecto personal y desplegándolo a Heroku
 
 15 de Septiembre: lectura de los conceptos teóricos de Kubernetes
 
