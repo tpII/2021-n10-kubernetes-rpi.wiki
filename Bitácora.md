@@ -4,9 +4,9 @@
 
 29 de Agosto: Recopilar información sobre docker y kubernetes.
 
-> Que es Kubernetes? https://tanzu.vmware.com/developer/guides/kubernetes/what-is-kubernetes/
+> ¿Qué es Kubernetes? https://tanzu.vmware.com/developer/guides/kubernetes/what-is-kubernetes/
 
-> Introduccion a Docker Containers en Kubernetes: https://tanzu.vmware.com/developer/guides/kubernetes/what-is-kubernetes/
+> Introducción a Docker Containers en Kubernetes: https://tanzu.vmware.com/developer/guides/kubernetes/what-is-kubernetes/
 
 Escribimos la plantilla de presentación del proyecto y el powerpoint correspondiente.
 
@@ -29,7 +29,7 @@ Alta disponibilidad con Kubernetes: https://medium.com/velotio-perspectives/demy
 Tutorial oficial de docker: https://docs.docker.com/get-started
 
 
-11 de Septiembre: experimentos con Dockerizando un projecto personal y desplegándolo a Heroku
+11 de Septiembre: experimentos Dockerizando un proyecto personal y desplegándolo a Heroku
 
 15 de Septiembre: lectura de los conceptos teóricos de Kubernetes
 
@@ -37,7 +37,7 @@ Tutorial oficial de docker: https://docs.docker.com/get-started
 
 19 de Septiembre: hecho el tutorial interactivo oficial de Kubernetes
 
-Que es Kubernetes? https://tanzu.vmware.com/developer/guides/kubernetes/what-is-kubernetes/
+¿Qué es Kubernetes? https://tanzu.vmware.com/developer/guides/kubernetes/what-is-kubernetes/
 
 Documentación oficial de Kubernetes: https://kubernetes.io/docs/home/
 
@@ -45,7 +45,7 @@ Documentación oficial de Kubernetes: https://kubernetes.io/docs/home/
 
 Recibidas las SBC, se procedió a evaluar el estado y los materiales.
 
-El sistema operativo que se utilizará para el proyecto en cada una de las Raspberry Pi será Raspbian 10 (Buster) con kernel Linux version 5.10. Se comprobó utilizando los comandos
+El sistema operativo que se utilizará para el proyecto en cada una de las Raspberry Pi será Raspbian 10 (Buster) con kernel Linux versión 5.10. Se comprobó utilizando los comandos
 
 ```
 uname -r
@@ -57,12 +57,12 @@ Para no tener que modificar la configuración de Access Point de las Raspberry P
 se las conectó mediante cables ethernet a un access point.
 
 El Access Point se encuentra alejado del router, por lo que se lo configuró
-para que funcione en modo puente WDS, a fin de brindar conexion a internet
+para que funcione en modo puente WDS, a fin de brindar conexión a internet
 a las Raspberry Pi.
 
 > Modelo del Access Point: TpLink TL-WR741ND v4.22
 
-> Guia de configuracin para [modo WDS Bridge](https://www.tp-link.com/us/support/faq/227/)
+> Guia de configuración para [modo WDS Bridge](https://www.tp-link.com/us/support/faq/227/)
 
 
 Se estableció una IP fija para cada RPi, modificando la configuración del archivo /etc/dhcpcd.conf
@@ -74,7 +74,7 @@ Dentro del mismo, se agregó al final del archivo:
 
 ```
 interface eth0
-    #reemplazar 'x' por el numero identificador de la CBC
+    #reemplazar 'x' por el número identificador de la CBC
     static ip_address=192.168.0.20x/24
     static routers=192.168.0.1
     static domain_name_servers=192.168.0.1
