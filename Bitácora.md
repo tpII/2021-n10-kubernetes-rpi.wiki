@@ -1,8 +1,8 @@
 ## Investigación
 
-16 de Agosto: me pase una hora leyendo la documentación de docker en https://docs.docker.com/get-started/. **F.P.**
-dbuserpwd
-29 de Agosto: Recopilar información sobre docker y kubernetes. **ALC**
+16 de Agosto: me pase una hora leyendo la documentación de docker en https://docs.docker.com/get-started/.
+
+29 de Agosto: Recopilar información sobre docker y kubernetes.
 
 > Que es Kubernetes? https://tanzu.vmware.com/developer/guides/kubernetes/what-is-kubernetes/
 
@@ -10,7 +10,7 @@ dbuserpwd
 
 Escribimos la plantilla de presentación del proyecto y el powerpoint correspondiente.
 
-02 de Septiembre: Información sobre sistemas de Alta Disponibilidad (High Availability). **ALC**
+02 de Septiembre: Información sobre sistemas de Alta Disponibilidad (High Availability).
 
 > https://us.sios.com/what-we-do/high-availability/
 
