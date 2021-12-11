@@ -219,6 +219,10 @@ http://tutorialesdeelectronicabasica.blogspot.com/2021/03/que-es-el-condensador-
 Para conectarlo, se utilizaron los pines 4 (5V PWR) y 6 (GND) para alimentación, y 5 (GPIO 3) para la transmision de datos.
 A su vez, fue necesario instalar los paquetes python3-pip y python3-dev para utilzar el modulo.
 
+![](https://github.com/tpII/2021-n10-kubernetes-rpi/blob/images/3_sensor_y_placa_diagrama.png)
+
+![](https://github.com/tpII/2021-n10-kubernetes-rpi/blob/images/4_sensor_y_placa_real.jpeg)
+
 El programa de prueba consiste en un simple script que lee los datos del sensor y los muestra por consola. Se realizan lecturas cada 5 segundos.
 Un detalle que fue descubierto es que dicho sensor es propenso a fallas al leer, sin importar del tiempo de espera entre lecturas. Por lo tanto, se utilizó una funcion especial de la libreria de Adafruit, la cual realiza 15 lecturas sucesivas en intervalos de 2 segundos hasta obtener una lectura valida. Esto reduce la probabilidad de obtener una lectura erronea.
 
@@ -253,9 +257,11 @@ while True:
 
 ```
 
-El mismo se encuentra dentro del archivo dht11_sensor_test.py, dentro del directorio dht11_sensor. Si se decea probarlo, copiar el script dentro de la Raspberry Pi que posea el sensor conectado y simplemente correr el mismo dentro del directorio donde se encuentre guardado mediante el comando:
+El mismo se encuentra dentro del archivo dht11_sensor_test.py, dentro del directorio dht11_sensor. Si se desea probarlo, copiar el script dentro de la Raspberry Pi que posea el sensor conectado y simplemente correr el mismo dentro del directorio donde se encuentre guardado mediante el comando:
 
     python3 dht11_sensor_test.py
+
+![](https://github.com/tpII/2021-n10-kubernetes-rpi/blob/images/2_lecturas_exitosas.png)
 
 ***
 
