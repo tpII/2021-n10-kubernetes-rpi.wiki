@@ -201,6 +201,8 @@ Se investigaron los framework express y sequelize de javascript para escribir un
 
 ***
 
+## Pruebas del sensor
+
 Para las pruebas con el sensor, se decidió ejecutar directamente sobre la placa un script en python para comprobar su funcionamiento.
 
 El sensor utilizado es el DHT11, que es un sensor de temperatura y humedad.
