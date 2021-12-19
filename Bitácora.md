@@ -680,7 +680,7 @@ How to use Node Selectors in Kubernetes: <https://www.howtoforge.com/use-node-se
 Desde el nodo maestro, agregaremos una etiqueta para que el nodo seleccionado por el sistema sea el correcto.
 
 ```bash
-    kubectl label node [nombre del nodo con el sensor] nombre_del_campo_lavel=lavel_a_usar
+    kubectl label node [nombre del nodo con el sensor] nombre_del_campo_label=label_a_usar
 ```
 
 En nuestro caso, la sentencia anterior quedaría:
