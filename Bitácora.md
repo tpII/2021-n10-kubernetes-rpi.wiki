@@ -424,7 +424,7 @@ Y en el mismo colocamos.
 ```dockerfile
 FROM arm32v7/python:3.7.12-buster
 
-RUN apt-get update && apt-get install -y python3-pip=21.3.1 rpi-gpio=0.6.5
+RUN apt-get update && apt-get install -y python3-pip=21.3.1 rpi.gpio=0.6.5
 
 RUN python3 -m pip install --upgrade pip setuptools wheel
 
@@ -432,7 +432,7 @@ RUN pip3 install Adafruit_DHT==1.4.0
 
 COPY dht11_sensor_test.py ./
 
-CMD [ "python 3", "DHT11_sensor_test.py" ]
+CMD [ "python3", "DHT11_sensor_test.py" ]
 ```
 
 Corriendo pruebas, nos dimos cuenta que, para funcionar en contenedores de forma adecuada, debemos hacerle una pequeña modificacion a nuestro script.
