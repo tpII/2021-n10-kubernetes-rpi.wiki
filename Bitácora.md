@@ -424,7 +424,7 @@ Y en el mismo colocamos.
 ```dockerfile
 FROM arm32v7/python:3.7.12-buster
 
-RUN apt-get update && apt-get install -y python3-pip=21.3.1 rpi.gpio=0.6.5
+RUN apt-get update && apt-get install -y python3-pip=18.1-5 rpi.gpio=0.6.5-1
 
 RUN python3 -m pip install --upgrade pip setuptools wheel
 
@@ -552,7 +552,7 @@ Metemos nuestro nuevo script en una imagen de docker. Para ello, editamos un doc
 ```dockerfile
 FROM arm32v7/python:3.7.12-buster
 
-RUN apt-get update && apt-get install -y python3-pip=21.3.1 rpi.gpio=0.6.5
+RUN apt-get update && apt-get install -y python3-pip=18.1-5 rpi.gpio=0.6.5-1
 
 RUN python3 -m pip install --upgrade pip setuptools wheel
 
